@@ -1,0 +1,5 @@
+node_modules/
+*.pdf
+*.zip
+preview.png
+.DS_Store
